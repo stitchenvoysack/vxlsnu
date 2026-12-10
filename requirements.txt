@@ -1,0 +1,5 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+ib_async==1.0.3
+eventkit==1.0.3
+nest-asyncio==1.6.0
+tzdata==2025.1
